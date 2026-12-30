@@ -1,2 +1,2 @@
 # RL-Optimal-Control
-First-order and distributed convex optimization algorithms from scratch (Subgradient, Proximal, Mirror Descent, Frank-Wolfe, ADMM) with energy-grid benchmarks.
+Reinforcement learning through dynamic programming and optimal control: Rollout, Policy Iteration, MPC, Value-Space Approximation, and safe multi-agent control.
